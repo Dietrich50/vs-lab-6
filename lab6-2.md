@@ -17,4 +17,4 @@ int main(int argc, char *argv[]) {
 }
 ```
 
-![Логотип Google](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/800px-Google_2015_logo.svg.png)
+![Логотип Google](https://play.google.com/store/apps/dev?id=5700313618786177705&hl=ru)
