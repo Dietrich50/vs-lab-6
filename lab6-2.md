@@ -14,6 +14,6 @@ int main(int argc, char *argv[]) {
     std::cout << "Hello, [Egorova Natalia Pavlovna]!" << std::endl;
 
     return 0;
-}
+}```
 
 ![Логотип Google](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/800px-Google_2015_logo.svg.png)
